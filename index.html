@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Frontend Mentor Stats Preview Card solution built with semantic HTML and CSS. 
+        Responsive design featuring Flexbox and fluid typography.">
+
+        <!-- CSS STYLES -->
+    <link rel="stylesheet" href="./styles.css">
+
+    <!-- ICON -->
+    <link rel="icon" href="./images/favicon-32x32.png" type="image/x-icon">
+
+    <title>Stats Preview Card | Frontend Mentor</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- CONTAINER -->
+    <main class="container">
+            <picture class="image-container">
+                <source 
+                media="(min-width:768px)" 
+                srcset="./images/image-header-desktop.jpg">
+                <img 
+                src="./images/image-header-mobile.jpg" alt="People working together in an office" class="card-img">
+            </picture>
+        <!-- CONTENT CONTAINER -->
+        <section class="content-container">
+                <h1 class="card-title">Get <span>insights</span> that help your business grow.</h1>
+                <p class="card-description">Discover the benefits of data analytics and make better 
+                    decisions regarding revenue, customer experience, and overall efficiency.</p>
+                <div class="card-data">
+                    <div>
+                        <span class="stats">10k+</span> 
+                        <span class="stats-heading">companies</span>
+                    </div>
+                    <div>
+                        <span class="stats">314</span> 
+                        <span class="stats-heading">templates</span>
+                    </div>
+                    <div>
+                        <span class="stats">12m+</span> 
+                        <span class="stats-heading">queries</span>
+                    </div>
+                </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Challenge by <a href="https://www.frontendmentor.io/challenges/stats-preview-card-component-8JqbgoU62">Frontend Mentor</a>. 
+            Coded by <a href="https://github.com/codecove01-netizen">Arati D'sa</a>.</p>
+    </footer>
+    
+</body>
+</html>
